@@ -133,8 +133,8 @@ A ballot was taken, the vote was canvassed and it was reported the following vot
  
     RATIFICATION
 
-         We, the undersigned shareholders, or assigned thereof, have read these minutes and do hereby approve,  
-    ratify and confirm all business transacted as reported herein.
+         We, the undersigned shareholders, or assigned thereof, have read these minutes and do hereby 
+   approve, ratify and confirm all business transacted as reported herein.
 
       SHAREHOLDERS:
 
