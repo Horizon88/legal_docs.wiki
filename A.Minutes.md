@@ -5,21 +5,17 @@
 
                                                     (Name of Company)
 
-            The annual meeting of the Shareholders of the corporation was held at(place of Company)
+            The annual meeting of the Shareholders of the corporation was held at (place of meeting)
 
-             ______________________________________________________________________________________ on 
+            on (date of meeting). 
 
-             _______________________, ___________________at___________ __.M.
-
-                  The meeting was called to order by _______________________(name) the __________________
-
-            (Title) of the corporation.
+            The meeting was called to order by (name) the __________________ (position) of the corporation.
 
 The secretary then reported that the meeting had been called pursuant to a notice of meeting and/or waiver of notice thereof in accordance with the by-laws. It was ordered that a copy of the notice and waiver of notice be appended to the minutes of the meeting.
 
 The secretary then read the roll of Shareholders from the stock transfer ledger. The following Shareholders were present in person or by proxy:
 
-Shareholder
+(Shareholders)
 
 
 
