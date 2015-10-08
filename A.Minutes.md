@@ -3,9 +3,9 @@
 
                                                          **Of**
 
-                                 ____________________________________(Name of Company)
+                                                    (Name of Company)
 
-                  The annual meeting of the Shareholders of the corporation was held at_______________________
+            The annual meeting of the Shareholders of the corporation was held at(place of Company)
 
              ______________________________________________________________________________________ on 
 
@@ -19,7 +19,7 @@ The secretary then reported that the meeting had been called pursuant to a notic
 
 The secretary then read the roll of Shareholders from the stock transfer ledger. The following Shareholders were present in person or by proxy:
 
-                    Shareholder	         Shares	             In Person	         By Proxy
+Shareholder
 
 
 
